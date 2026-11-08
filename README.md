@@ -3,13 +3,14 @@
 <div align="center">
   <p>Standardized Data Layer event patterns and JavaScript utilities for high-performance marketing analytics.</p>
   <p>
-    <a href="#-english">🇺🇸 English</a> | 
-    <a href="#-português">🇧🇷 Português</a>
+    <a href="#english">🇺🇸 English</a> | 
+    <a href="#português">🇧🇷 Português</a>
   </p>
 </div>
 
 ***
 
+<a id="english"></a>
 ## 🇺🇸 English
 
 ### Overview
@@ -40,6 +41,7 @@ Looking for elite B2B infrastructure and high-ticket digital engineering?
 
 ***
 
+<a id="português"></a>
 ## 🇧🇷 Português
 
 ### Visão Geral
